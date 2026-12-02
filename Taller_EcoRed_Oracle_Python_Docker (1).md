@@ -237,6 +237,10 @@ Se hicieron los comandos de pip install para descargar los requerimientos de pyt
 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
+<img width="1036" height="226" alt="image" src="https://github.com/user-attachments/assets/bc45ba53-91ad-43ee-8c96-96e48830391d" />
+
+Ya aparece el link para ingresar a la ip del proyecto
+
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
