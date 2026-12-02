@@ -249,6 +249,13 @@ Ya aparece el link para ingresar a la ip del proyecto
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
+<img width="591" height="295" alt="image" src="https://github.com/user-attachments/assets/d192e258-3a05-412e-a72b-cda423423e37" />
+
+Se cambio la opcion de Mutual tls
+
+
+
+
 ### Paso 4.3. Registrar una empresa
 
 Abre http://localhost:5000, utiliza el acceso simulado y registra:
