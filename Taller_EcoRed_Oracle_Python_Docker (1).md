@@ -258,6 +258,10 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | Ciudad | Bogotá |
 | Sector | Reciclaje |
 
+<img width="1678" height="937" alt="image" src="https://github.com/user-attachments/assets/2ca636fc-a6a3-4f22-82ea-86eca903dda3" />
+
+Agregue los valores para registrar la empresa
+
 Pulsa **Guardar empresa**.
 
 ### Paso 4.4. Registrar un material
