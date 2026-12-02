@@ -241,6 +241,10 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 
 Ya aparece el link para ingresar a la ip del proyecto
 
+<img width="1136" height="201" alt="image" src="https://github.com/user-attachments/assets/8eb1a94a-8e3c-4c5a-b4d3-30321a4359bf" />
+
+Ya se guardo la informacion
+
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
