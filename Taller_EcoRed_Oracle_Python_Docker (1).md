@@ -291,6 +291,10 @@ En Materiales registra:
 
 Pulsa **Guardar publicación**.
 
+<img width="466" height="326" alt="image" src="https://github.com/user-attachments/assets/c77ab8b8-0e45-4ba0-9d13-45990cbda9fb" />
+
+Ya se muestran los cambios de registro de materiales
+
 ### Paso 4.5. Verificar la información en Oracle
 
 En Database Actions, ingresa con ECORED y ejecuta:
