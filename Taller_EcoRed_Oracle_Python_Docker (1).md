@@ -34,7 +34,6 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 1. Ingresa a https://cloud.oracle.com/ y busca **Autonomous Database** (también puede aparecer como Autonomous AI Database).
 2. Selecciona **Create Autonomous Database** y el compartimento de trabajo.
 3. Configura:
-<img width="417" height="247" alt="image" src="https://github.com/user-attachments/assets/4307fdcc-c5d3-4326-abee-2353617d43ff" />
 
 | Parámetro | Valor |
 |---|---|
