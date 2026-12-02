@@ -303,6 +303,9 @@ En Database Actions, ingresa con ECORED y ejecuta:
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="1018" height="792" alt="image" src="https://github.com/user-attachments/assets/d5c48372-1ef2-4fcb-bda0-8c9506066da5" />
+
+Se muestran los registros de la base de datos
 
 Comprueba la relación entre ambas tablas:
 
@@ -311,6 +314,9 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="1179" height="655" alt="image" src="https://github.com/user-attachments/assets/5e40ccef-e2a4-49bf-9310-50468de35036" />
+
+Se muestra la relacion de las tablas
 
 Detén el backend con `Ctrl+C`.
 
