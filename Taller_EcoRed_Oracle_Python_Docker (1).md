@@ -339,6 +339,10 @@ CMD ["python", "app.py"]
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
+<img width="775" height="370" alt="image" src="https://github.com/user-attachments/assets/0f2dc567-3300-4bb8-baf5-3e174f213097" />
+
+Se crea el archivo dockerfile con sus credenciales
+
 ### Paso 5.2. Construir la imagen
 
 Abre Docker Desktop y ejecuta en la terminal:
@@ -347,14 +351,27 @@ Abre Docker Desktop y ejecuta en la terminal:
 docker build -t ecored-oracle:v1 .
 docker images
 ```
+<img width="1238" height="171" alt="image" src="https://github.com/user-attachments/assets/7cb8825d-8d2e-4dca-879e-b3bcdd92c66c" />
+
+Se creo la build ecored-oracle:v1
 
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
+
+<img width="896" height="316" alt="image" src="https://github.com/user-attachments/assets/af4372e2-0822-4650-b8a0-db08f8127d83" />
+
+Ya aparece el ecored-oracle:v1 en la imagenes del docker
 
 ### Paso 5.3. Ejecutar el contenedor
 
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
 ```
+<img width="1267" height="946" alt="image" src="https://github.com/user-attachments/assets/9ed8fe3f-8b0e-400d-a787-1a37cfc0fa56" />
+
+<img width="1239" height="87" alt="image" src="https://github.com/user-attachments/assets/31703b4e-50e5-453d-a58c-816ebbf74dc5" />
+
+
+Ya ejecuta el puerto 8080
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
@@ -368,8 +385,22 @@ Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los regist
 docker stop ecored-container
 docker start ecored-container
 ```
+<img width="841" height="67" alt="image" src="https://github.com/user-attachments/assets/6f76feb7-ebbb-427f-b1cb-d561e6de62e7" />
+
+<img width="1444" height="778" alt="image" src="https://github.com/user-attachments/assets/961103d4-0483-4a48-8105-e48358025f11" />
+
+
+Se detuvo el contenedor de ecored
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
+
+<img width="854" height="62" alt="image" src="https://github.com/user-attachments/assets/77c56a29-94e7-4755-9f11-e8d2c9ff4148" />
+
+Se vuelve a ejecutar para ver que si sirve
+
+<img width="1502" height="954" alt="image" src="https://github.com/user-attachments/assets/2207fee5-0d8a-4337-ac51-3c959e6f745c" />
+
+Si sirvio el comando
 
 ## Reto y entregable
 
